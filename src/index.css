@@ -1,0 +1,11 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Optional: ensures padding/border are included in element's total width/height calculation */
+}
+
+/* It's also good practice to explicitly set margin and padding for the body and html elements */
+html, body {
+  margin: 0;
+  padding: 0;
+}
