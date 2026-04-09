@@ -292,9 +292,16 @@ const Signup = () => {
 
                     <Typography variant="body1" textAlign="center" mt={2}>
                         Already have an account?{" "}
-                        <Link href="#" underline="hover">
+                        {/* <Link href="#" underline="hover">
                             Log in
-                        </Link>
+                        </Link> */}
+                        <span style={{
+                            color: "#E00702",
+                            fontWeight: 600,
+                            cursor: "pointer",
+                            textDecoration: "underline",
+
+                        }} onClick={() => navigate("/auth/login")}>Log in</span>
                     </Typography>
                 </Paper>
             </Box>

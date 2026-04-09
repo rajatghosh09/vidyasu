@@ -224,24 +224,17 @@ const Login = () => {
           </form>
           <Divider sx={{ my: 3, color: "text.secondary" }}>OR</Divider>
 
-          {/* Google Button */}
-          {/* <Button
-            variant="outlined"
-            fullWidth
-            sx={{
-              py: 1.2,
-              borderColor: "#000",
-              color: "#000",
-            }}
-          >
-            Sign up with Google
-          </Button> */}
-
           <Typography variant="body1" textAlign="center" mt={2}>
             Don’t have an account?
-            <Link href="#" underline="hover">
+            {/* <Link href="/auth/signup" underline="hover">
               Create account
-            </Link>
+            </Link> */}
+            <span style={{
+              color: "#E00702",
+              fontWeight: 600,
+              cursor: "pointer",
+              textDecoration: "underline",
+            }} onClick={() => navigate("/auth/signup")}>Create account</span>
           </Typography>
         </Paper>
       </Box>
